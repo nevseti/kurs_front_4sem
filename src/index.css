@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .challonge-dots {
+    background-color: #161616;
+    background-image: radial-gradient(
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px
+    );
+    background-size: 14px 14px;
+  }
+
+  .challonge-input {
+    @apply rounded-lg border border-white/10 bg-[#1c1c1c] px-3 py-2.5 text-sm text-white placeholder:text-neutral-500 outline-none transition-colors;
+    @apply focus:border-challonge-accent focus:ring-1 focus:ring-challonge-accent;
+  }
+
+  .challonge-btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-challonge-accent px-8 py-3 text-sm font-semibold text-[#1a0f06] shadow-md outline-none transition-colors;
+    @apply hover:brightness-110 active:brightness-95;
+  }
+}
